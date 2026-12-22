@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22 09:39:58",
+    "generated_at": "2026-12-22 17:46:08",
     "start_date": "2021-06-21",
     "end_date": "2026-12-22",
     "total_days": 1340,
@@ -13,7 +13,7 @@
       "USD/JPY"
     ],
     "data_source": "中国人民银行官方中间价 (akshare)",
-    "version": "Ver1.212"
+    "version": "Ver1.213"
   },
   "daily": {
     "USD/CNY": {
